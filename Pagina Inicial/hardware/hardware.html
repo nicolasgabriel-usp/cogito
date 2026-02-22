@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hardware</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', Times, serif, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    /* Barra lateral esquerda fixa */
+    .left-sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 250px;
+      height: 100vh; /* ocupa 100% da altura da tela */
+      background-color: #08004c;
+      border-right: 2px solid #ffffff33;
+      padding: px 15px;
+      box-sizing: border-box;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .left-sidebar h2 {
+      font-size: 16px;
+      color: white;
+      margin: 101px 0;
+      cursor: pointer;
+      padding: 10px;
+      width: 100%;
+      background-color: #011206;
+      border-radius: 10px;
+      text-align: center;
+      transition: background-color 0.5s;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .left-sidebar h2:hover {
+      background-color: #26b3d214;
+    }
+
+    /* Conteúdo principal com margem à esquerda */
+    .main-content {
+      margin-left: 220px; /* espaço para a barra lateral */
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: 'Orbitron', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #070742;
+      background-image: url('https://www.transparenttextures.com/patterns/black-linen.png');
+      background-repeat: repeat;
+      background-size: auto;
+      color: #fff;
+      position: relative;
+      z-index: 2;
+      overflow: hidden;
+    }
+
+    .subtitle-container {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #070742;
+      white-space: nowrap;
+      overflow-x: auto;
+      z-index: 2;
+    }
+
+    .subtitle {
+      font-family: 'Quicksand', sans-serif;
+      color: #fff;
+      font-size: 15px;
+      margin: 5px 10px;
+      text-align: center;
+      position: relative;
+    }
+
+    .spot {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.9;
+      animation: moveAndFade 8s infinite alternate;
+      z-index: 1;
+    }
+
+    .spot1 {
+      width: 300px;
+      height: 300px;
+      top: -50px;
+      left: -50px;
+      background: rgba(4, 0, 255, 0.091);
+    }
+
+    .spot2 {
+      width: 350px;
+      height: 350px;
+      top: -100px;
+      right: -100px;
+      background: rgba(0, 225, 199, 0.126);
+    }
+
+    .spot3 {
+      width: 250px;
+      height: 250px;
+      bottom: -50px;
+      left: 50%;
+      background: rgba(255, 191, 0, 0.098);
+      transform: translateX(-50%);
+    }
+
+    @keyframes moveAndFade {
+      0% {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.2);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra lateral fixa à esquerda -->
+  <div class="left-sidebar">
+    <h2 onclick="location.href='index.html'">Início</h2>
+    <h2 onclick="location.href='sobre.html'">Sobre</h2>
+    <h2 onclick="location.href='contato.html'">Contato</h2>
+  </div>
+
+  <!-- Conteúdo principal deslocado para a direita -->
+  <div class="main-content">
+    <h1>
+      Hardware
+      <div class="spot spot1"></div>
+      <div class="spot spot2"></div>
+      <div class="spot spot3"></div>
+    </h1>
+
+    <div class="subtitle-container">
+      <div class="subtitle">Sistemas digitais</div>
+    </div>
+    
+    <section>
+      <p>
+        Hardware é a parte física de um computador ou de qualquer dispositivo eletrônico. Envolve todos os componentes tangíveis, ou seja, que você pode tocar, como placas, cabos, chips, teclados, telas, etc. Ele é essencial para o funcionamento dos sistemas computacionais e trabalha em conjunto com o software (os programas e instruções).
+      </p>
+    
+      <h2>Classificação do hardware</h2>
+    
+      <h3>Hardware de entrada</h3>
+      <p>Permite ao usuário inserir dados no sistema.</p>
+      <p><strong>Exemplos:</strong> teclado, mouse, scanner, microfone, câmera.</p>
+    
+      <h3>Hardware de saída</h3>
+      <p>Apresenta os resultados do processamento ao usuário.</p>
+      <p><strong>Exemplos:</strong> monitor, impressora, caixa de som.</p>
+    
+      <h3>Hardware de entrada e saída</h3>
+      <p>Fazem as duas funções, como leitura e gravação.</p>
+      <p><strong>Exemplos:</strong> pen drives, HDs externos, telas sensíveis ao toque.</p>
+    
+      <h3>Hardware de processamento</h3>
+      <p>Responsável por interpretar e executar instruções.</p>
+      <p><strong>Principal exemplo:</strong> CPU (Unidade Central de Processamento).</p>
+    
+      <h3>Hardware de armazenamento</h3>
+      <p>Guarda dados e programas, de forma temporária ou permanente.</p>
+      <p><strong>Exemplos:</strong> memória RAM, HD, SSD, cartões de memória.</p>
+    
+      <h2>Importância do hardware</h2>
+      <p>
+        Sem hardware, o software não tem onde rodar. Ele forma a base física sobre a qual todo o sistema computacional é construído, seja em um computador pessoal, celular, servidor, ou mesmo em dispositivos embarcados (como eletrodomésticos inteligentes).
+      </p>
+    
+      <h2>Hardware: Expansão do conceito</h2>
+      <p>
+        Hardware é o conjunto de todos os componentes físicos que compõem um sistema computacional ou eletrônico. Ele serve como base para o funcionamento dos softwares, que são os programas e sistemas operacionais que dão instruções para esses componentes.
+      </p>
+    
+      <h2>Principais componentes de hardware</h2>
+    
+      <h3>Unidade Central de Processamento (CPU)</h3>
+      <p>É o “cérebro” do computador.</p>
+      <p>Responsável por executar as instruções dos programas, fazer cálculos e controlar outras partes do sistema.</p>
+      <p>Composta por unidades como a Unidade Lógica e Aritmética (ALU) e Unidade de Controle (CU).</p>
+    
+      <h3>Memória</h3>
+      <ul>
+        <li><strong>Memória RAM (Random Access Memory):</strong> memória temporária e volátil, usada para armazenar dados e instruções enquanto o computador está ligado.</li>
+        <li><strong>Memória ROM (Read-Only Memory):</strong> memória permanente, que contém instruções básicas para o hardware funcionar.</li>
+        <li><strong>Armazenamento secundário:</strong> HD, SSD, onde os dados ficam guardados permanentemente.</li>
+      </ul>
+    
+      <h3>Placa-mãe</h3>
+      <p>
+        A base física onde todos os componentes são conectados. Permite a comunicação entre CPU, memória, dispositivos de entrada/saída.
+      </p>
+    
+      <h3>Dispositivos de entrada</h3>
+      <p>Permitem que o usuário insira dados no sistema.</p>
+      <p><strong>Exemplos:</strong> teclado, mouse, scanner, microfone, sensores.</p>
+    
+      <h3>Dispositivos de saída</h3>
+      <p>Apresentam informações processadas para o usuário.</p>
+      <p><strong>Exemplos:</strong> monitor, impressora, alto-falantes.</p>
+    
+      <h3>Dispositivos de armazenamento</h3>
+      <p>Guardam dados de forma permanente ou temporária.</p>
+      <p><strong>Exemplos:</strong> discos rígidos, unidades de estado sólido, cartões SD.</p>
+    
+      <h3>Dispositivos auxiliares</h3>
+      <p>Fontes de alimentação, coolers, placas gráficas (GPU), placas de som, interfaces de rede.</p>
+    
+      <h2>Tipos de hardware</h2>
+      <ul>
+        <li><strong>Hardware interno:</strong> componentes que ficam dentro do gabinete, como CPU, memória, placa-mãe, discos.</li>
+        <li><strong>Hardware externo:</strong> periféricos conectados ao computador, como impressoras, teclados, monitores.</li>
+      </ul>
+    
+      <h2>Funcionamento básico do hardware</h2>
+      <p>
+        Quando um programa é executado, a CPU lê as instruções da memória e processa os dados. A comunicação entre os componentes ocorre por meio de barramentos (vias físicas que transmitem dados e sinais). O hardware de entrada capta os dados, o hardware de processamento executa as operações e o hardware de saída exibe os resultados.
+      </p>
+    
+      <h2>Hardware especializado</h2>
+      <p>Além do hardware de computadores tradicionais, existem dispositivos especializados como:</p>
+      <ul>
+        <li><strong>Hardware embarcado:</strong> dispositivos integrados em outros aparelhos, como microcontroladores em carros, eletrodomésticos, drones.</li>
+        <li><strong>Hardware para computação neuromórfica:</strong> chips que simulam o funcionamento do cérebro humano para inteligência artificial.</li>
+        <li><strong>Hardware para alta performance:</strong> supercomputadores, servidores, placas gráficas para processamento intensivo.</li>
+      </ul>
+    
+      <h2>Tendências atuais</h2>
+      <ul>
+        <li><strong>Miniaturização:</strong> componentes cada vez menores para dispositivos mais compactos e potentes.</li>
+        <li><strong>Velocidade:</strong> aumento da capacidade de processamento e memória.</li>
+        <li><strong>Eficiência energética:</strong> redução do consumo para dispositivos móveis e data centers.</li>
+        <li><strong>Integração com software:</strong> desenvolvimento de hardware otimizado para IA, realidade aumentada, computação quântica.</li>
+      </ul>
+    </section>
+    
+  </div>
+</body>
+</html>
